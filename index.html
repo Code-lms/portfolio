@@ -27,5 +27,15 @@
       <p>Automation &amp; tools</p>
     </a>
   </main>
+
+  <section class="chat" aria-label="Chat">
+    <div class="chat__messages" id="chat-messages" aria-live="polite"></div>
+    <form class="chat__form" id="chat-form">
+      <input class="chat__input" id="chat-input" type="text" placeholder="Schreib etwas…" autocomplete="off" aria-label="Nachricht">
+      <button class="chat__send" type="submit">Senden</button>
+    </form>
+  </section>
+
+  <script src="js/chat.js"></script>
 </body>
 </html>
