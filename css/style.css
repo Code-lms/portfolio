@@ -82,7 +82,10 @@ a { color: inherit; text-decoration: none; }
 
 /* Stack panels on small screens */
 @media (max-width: 700px) {
-  .panels { grid-template-columns: 1fr; max-width: 360px; }
+  .hero { padding: 40px 0 32px; }
+  .hero__photo { width: 120px; height: 120px; }
+  .panels { grid-template-columns: 1fr; max-width: 420px; gap: 16px; margin-bottom: 32px; }
+  .panel { aspect-ratio: auto; padding: 28px 24px; }  /* flatter cards instead of tall squares */
 }
 
 /* ---------- Sub-pages ---------- */
@@ -145,5 +148,7 @@ a { color: inherit; text-decoration: none; }
 }
 
 @media (max-width: 700px) {
-  .chat { max-width: 360px; }
+  .chat { max-width: 420px; margin-bottom: 40px; }
+  .chat__msg { max-width: 85%; }
+  .chat__input { font-size: 16px; }  /* stops iPhones from zooming in on tap */
 }
